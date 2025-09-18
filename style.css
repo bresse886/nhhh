@@ -1,0 +1,14 @@
+.container {
+	text-align: center;
+	margin-top: 50px;
+}
+
+.colored-word {
+	color: #3498db;
+	font-family: Arial, sans-serif;
+}
+
+.sample-image {
+	margin-top: 20px;
+	border-radius: 8px;
+}
